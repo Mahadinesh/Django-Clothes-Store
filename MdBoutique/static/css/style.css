@@ -1,0 +1,122 @@
+* {
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header#site-header {
+    height: 45px;
+}
+
+main { 
+    margin-top: 55px;
+    margin-bottom: 30px;
+}
+
+
+#home-carousel {
+    .custom-carousel img {
+        aspect-ratio: 16/6;
+        object-fit: cover;
+        object-position: top;
+    }
+}
+
+#carousel-preview {
+
+
+        .custom-carousel img {
+            width: 100%;
+            height: 350px;
+            aspect-ratio: 16/8;
+            /* display: none;  */
+            object-fit: cover;
+            object-position: top; 
+        }
+}
+
+/* .card img {
+    width: 100%;
+    height: 200px;   
+    object-fit: cover;  
+    object-position: center; 
+    
+} */
+
+ /* .carousel-cards-container {
+        div.card {
+            height: 160px;
+
+            img {
+                aspect-ratio: 16/4;
+                width: 100%;
+                object-fit: cover;
+                object-position: top;
+            }
+        }
+    } */
+
+.navbar {
+  background-color: #efcfed !important; 
+  font-weight: bold;
+}
+
+.navbar .nav-link {
+  color: #0c0c0c !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ab20d5 !important;
+}
+
+
+ .container-fluid .navbar-brand {
+    color: #e83449 !important;
+} 
+
+.add-btn {
+  background-color: rgb(243, 244, 223) !important;
+  color: black !important;
+}
+.add-btn:hover {
+  background-color: rgb(233, 100, 233) !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: rgb(245, 240, 240) !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  color: #ab20d5 !important; 
+}
+
+.form-control {
+  background-color: #fdf7f7 !important; 
+}
+.form-control::placeholder {
+    color: black !important; 
+}
+
+.search-btn {
+  color: #0f0f0f;
+  background-color: whitesmoke; 
+}
+
+.search-btn:hover {
+  background-color: #c533cd; 
+}
+
+.carousel-caption h5 {
+  font-weight: bold;
+  color: yellow;
+  text-shadow: 0 0 3px #131213, 0 0 3px #111111;
+}
+
+.carousel-caption p {
+  font-weight: bold;
+  font-style: italic;
+  font-size: large;
+  color: yellow;
+  text-shadow: 0 0 3px #131313, 0 0 3px #101010;
+}
+
